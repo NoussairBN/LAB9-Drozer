@@ -1,0 +1,6 @@
+dz> run app.service.info -a com.withsecure.example.sieve
+Package: com.withsecure.example.sieve
+  com.withsecure.example.sieve.service.AuthService
+    Permission: null
+  com.withsecure.example.sieve.service.CryptoService
+    Permission: null

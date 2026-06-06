@@ -1,0 +1,8 @@
+dz> run app.activity.info -a com.withsecure.example.sieve
+Package: com.withsecure.example.sieve
+  com.withsecure.example.sieve.activity.MainLoginActivity
+    Permission: null
+  com.withsecure.example.sieve.activity.FileSelectActivity
+    Permission: null
+  com.withsecure.example.sieve.activity.PWList
+    Permission: null

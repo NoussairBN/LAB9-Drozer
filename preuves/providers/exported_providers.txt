@@ -1,0 +1,24 @@
+dz> run app.provider.info -a com.withsecure.example.sieve
+Package: com.withsecure.example.sieve
+  Authority: com.withsecure.example.sieve.provider.DBContentProvider
+    Read Permission: null
+    Write Permission: null
+    Content Provider: com.withsecure.example.sieve.provider.DBContentProvider
+    Multiprocess Allowed: True
+    Grant Uri Permissions: False
+    Uri Permission Patterns:
+    Path Permissions:
+      Path: /Keys
+        Type: PATTERN_LITERAL
+        Read Permission: com.withsecure.example.sieve.READ_KEYS
+        Write Permission: com.withsecure.example.sieve.WRITE_KEYS
+      Path: /Keys/*
+        Type: PATTERN_LITERAL
+        Read Permission: com.withsecure.example.sieve.READ_KEYS
+        Write Permission: com.withsecure.example.sieve.WRITE_KEYS
+  Authority: com.withsecure.example.sieve.provider.FileBackupProvider
+    Read Permission: null
+    Write Permission: null
+    Content Provider: com.withsecure.example.sieve.provider.FileBackupProvider
+    Multiprocess Allowed: True
+    Grant Uri Permissions: False

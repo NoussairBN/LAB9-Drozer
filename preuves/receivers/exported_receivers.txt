@@ -1,0 +1,4 @@
+dz> run app.broadcast.info -a com.withsecure.example.sieve
+Package: com.withsecure.example.sieve
+  androidx.profileinstaller.ProfileInstallReceiver
+    Permission: android.permission.DUMP
